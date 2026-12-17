@@ -2,3 +2,8 @@ node_modules/
 venv/
 __pycache__/
 *.log
+
+# Customer data: PDFs and the index built from them stay local
+assets/*
+!assets/.gitkeep
+search_index.json
